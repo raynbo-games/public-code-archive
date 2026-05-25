@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "I hear it can even break gods",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Unobtainable"
+  ],
+  "tool": {
+    "damage": 1000000,
+    "speed": 0.1,
+    "types": [
+      "BlockBreaker",
+      "Godly"
+    ]
+  }
+}

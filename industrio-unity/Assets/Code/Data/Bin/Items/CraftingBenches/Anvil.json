@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Used to craft tools and weapons",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Machine"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 60,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": true,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "RequireSupport",
+        "data": {}
+      }
+    ]
+  },
+  "recipes": [
+    {
+      "benches": ["BasicWorkbench", "Workbench", "IndustrialWorkbench"],
+      "inputs": [
+        {
+          "item": "IronIngot",
+          "quantity": 50
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Anvil",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

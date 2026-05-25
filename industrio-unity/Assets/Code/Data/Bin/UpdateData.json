@@ -1,0 +1,21 @@
+{
+  "Title": "First Public Release",
+  "Description": "The very first public version of the game!\nFeatures include:\n - Industria Player Zone: Build your very own base in the starter sector of Industria\n - Industria Hub Zone: Go here to buy and sell items, mine resources, fight mobs for special drops and more\n - Crafting system: initial manual crafting system at the starter workbench\n - Combat system: Fight blobs at the Industria Hub to get goop and rare parts that stick to them\n - Farming: work not eat not as you can farm wheat to make bread to sell or eat to gain health back in your combat endeavors\n - And much much more!",
+  "Added": [
+    "Blocks: Dirt, Gravel, Oak Plank, Oak Plank Slab, Oak Plank Stair, Oak Sapling, Oak Wood, Sand, Starter Workbench, Stone",
+    "Non-obtainable blocks: Bedrock, Oak Tree",
+    "/info command: Shows current game version information",
+    "Join codes: Use a players code to join there current zone",
+    ""
+  ],
+  "Removed": [],
+  "Changed": [
+    "Build generation logic"
+  ],
+  "Fixed": [
+    "Voxel names not generating from block data",
+    "Initial inventory loading on every load instead of just the first load",
+    "Visitors breaking your zone if they rejoin your server after leaving your zone",
+    "Zone loading bug where the zone would not spawn the character in the right area if visiting a local zone"
+  ]
+}

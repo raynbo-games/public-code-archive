@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "The most basic ingot... now make steel with it",
+  "tooltip": "",
+  "limited": "",
+  "recipes": [
+    {
+      "benches": ["BasicWorkbench", "Workbench", "IndustrialWorkbench"],
+      "inputs": [
+        {
+          "item": "IronBlock",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "IronIngot",
+          "quantity": 10
+        }
+      ]
+    }
+  ]
+}

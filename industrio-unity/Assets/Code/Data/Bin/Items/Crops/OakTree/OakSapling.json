@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Plank on grass to grow a oak tree",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Crop"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 40,
+    "tools": [
+      "Axe"
+    ],
+    "canRotate": true,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "RequireSupport",
+        "data": {
+          "blocks": ["Grass"]
+        }
+      },
+      {
+        "name": "Crop",
+        "data": {
+          "stages": [{
+              "time": 300,
+              "child": ""
+          }],
+          "grown": "OakTree"
+      }
+      }
+    ]
+  }
+}

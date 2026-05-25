@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "A basic conveyor that turns right",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Machine"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 40,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": true,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "OverrideDrops",
+        "data": {
+          "drops": [
+            {
+              "item": "Conveyor",
+              "quantity": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "recipes": [
+    {
+      "benches": ["IndustrialWorkbench"],
+      "inputs": [
+        {
+          "item": "Conveyor",
+          "quantity": 1
+        }
+      ],
+      "outputs": [
+        {
+          "item": "ConveyorRight",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

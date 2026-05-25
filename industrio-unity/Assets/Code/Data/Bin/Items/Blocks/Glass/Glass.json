@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "A transparent block that protects you from the elements",
+  "tooltip": "",
+  "limited": "",
+  "block": {
+    "voxel": "",
+    "health": 20,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": false,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": true,
+    "isSolidBlock": true
+  }
+}

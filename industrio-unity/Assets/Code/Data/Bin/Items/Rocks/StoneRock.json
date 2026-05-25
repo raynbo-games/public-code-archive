@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "A rock containing stone",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Unobtainable"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 40,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": true,
+    "canPlaceUpsideDown": true,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "RequireSupport",
+        "data": {}
+      },
+      {
+        "name": "Staged",
+        "data": {
+          "stages": ["1"]
+        }
+      },
+      {
+        "name": "OverrideDrops",
+        "data": {
+          "drops": [
+            {
+              "item": "Coal",
+              "quantity": 6,
+              "table": [
+                [
+                  2,
+                  20
+                ],
+                [
+                  3,
+                  30
+                ],
+                [
+                  4,
+                  30
+                ],
+                [
+                  5,
+                  10
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

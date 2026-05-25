@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "A basic axe for chopping wood",
+  "tooltip": "",
+  "limited": "",
+  "tool": {
+    "damage": 5,
+    "speed": 0.5,
+    "types": [
+      "Axe",
+      "BlockBreaker",
+      "StarterItem"
+    ]
+  },
+  "recipes": [
+    {
+      "benches": ["StarterWorkbench", "BasicWorkbench", "Workbench", "IndustrialWorkbench"],
+      "inputs": [
+        {
+          "item": "OakWood",
+          "quantity": 10
+        }
+      ],
+      "outputs": [
+        {
+          "item": "WoodAxe",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

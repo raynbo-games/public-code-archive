@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Crush it, placed it, step on it, stand under it, and enjoy not being crushed!",
+  "tooltip": "",
+  "limited": "",
+  "block": {
+    "voxel": "",
+    "health": 40,
+    "tools": [
+      "Shovel"
+    ],
+    "canRotate": false,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": true,
+    "isSolidBlock": true
+  }
+}

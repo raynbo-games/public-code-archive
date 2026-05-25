@@ -1,0 +1,19 @@
+/**Misc data for the game */
+export namespace MiscData {
+    /**The number of items in the current build */
+    export const ItemCount: number = __items__;
+    /**The number of blocks in the current build */
+    export const BlockCount: number = __blocks__;
+    /**The number of benches in the current build */
+    export const BenchCount: number = __benches__;
+    /**The number of recipes in the current build */
+    export const RecipeCount: number = __recipes__;
+    /**The number of item tags in the current build */
+    export const ItemTagCount: number = __itemTags__;
+    /**The number of tool types in the current build */
+    export const ToolTypeCount: number = __toolTypes__;
+    /**The number of tools in the current build */
+    export const ToolCount: number = __tools__;
+    /**An array of useful tips for the player */
+    export const Tips: string[] = [__tips__];
+}

@@ -1,0 +1,22 @@
+    /**Item class for __systemName__ constructor */
+    export class __systemName__ extends Item {
+        public readonly id: number = __id__;
+        public readonly name: string = `__name__`;
+        public readonly systemName: string = `__systemName__`;
+        public readonly description: string = `__description__`;
+        public readonly tooltip: string = `__tooltip__`;
+        public readonly limited?: string = `{item["limited"]}`;__limited__
+        public readonly tags: Constructor<ItemTag>[] = [__tags__];
+        public readonly icon: Texture2D | undefined = undefined;
+        public readonly tool: GameObject | undefined = undefined;
+
+        public constructor() {
+            super();
+            if ($CLIENT) {
+                this.icon = Asset.LoadAssetIfExists(`Assets/Resources/Items/Icons/__systemName__Icon.png`);
+                this.tool = Asset.LoadAssetIfExists(`Assets/Resources/Items/Tools/__systemName__Tool.prefab`);
+            }
+        }
+    }
+    /**The __systemName__ recipe list constructor by id */
+    export const ___id__ = __systemName__;

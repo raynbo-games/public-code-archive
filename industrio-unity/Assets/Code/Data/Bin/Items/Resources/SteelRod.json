@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "A rod of compressed steel",
+  "tooltip": "",
+  "limited": "",
+  "recipes": [
+    {
+      "benches": ["Anvil"],
+      "inputs": [
+        {
+          "item": "SteelIngot",
+          "quantity": 25
+        }
+      ],
+      "outputs": [
+        {
+          "item": "SteelRod",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

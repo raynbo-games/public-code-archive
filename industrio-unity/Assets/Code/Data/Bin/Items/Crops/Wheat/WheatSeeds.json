@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Plant in soil to grow wheat",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Crop"
+  ],
+  "block": {
+    "voxel": "WheatCrop",
+    "health": 0,
+    "canRotate": false,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "RequireSupport",
+        "data": {
+          "blocks": [
+            "Soil"
+          ]
+        }
+      },
+      {
+        "name": "Crop",
+        "data": {
+          "stages": [
+            {
+              "time": 120,
+              "child": "0"
+            },
+            {
+              "time": 120,
+              "child": "1"
+            },
+            {
+              "time": 120,
+              "child": "2"
+            }
+          ],
+          "grown": "GrownWheat"
+        }
+      }
+    ]
+  }
+}

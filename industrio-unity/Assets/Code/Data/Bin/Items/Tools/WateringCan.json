@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Use on soil to water crops and make them grow 1.5x faster!",
+  "tooltip": "",
+  "limited": "",
+  "tool": {
+    "damage": 720,
+    "speed": 0,
+    "types": [
+      "WateringCan"
+    ]
+  },
+  "recipes": [
+    {
+      "benches": ["BasicWorkbench", "Workbench", "IndustrialWorkbench", "Anvil"],
+      "inputs": [
+        {
+          "item": "OakWood",
+          "quantity": 10
+        }
+      ],
+      "outputs": [
+        {
+          "item": "WateringCan",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

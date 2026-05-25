@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Used to cook food and smelt ores",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Machine"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 60,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": true,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "RequireSupport",
+        "data": {}
+      }
+    ]
+  },
+  "recipes": [
+    {
+      "benches": ["BasicWorkbench", "Workbench", "IndustrialWorkbench"],
+      "inputs": [
+        {
+          "item": "Stone",
+          "quantity": 100
+        },
+        {
+          "item": "IronIngot",
+          "quantity": 50
+        }
+      ],
+      "outputs": [
+        {
+          "item": "BlastFurnace",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

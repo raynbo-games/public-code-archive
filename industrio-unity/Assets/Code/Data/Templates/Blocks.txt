@@ -1,0 +1,64 @@
+import { Block } from "Code/Data/Classes/Block"
+import { FlipUtil } from "Code/Utility/FlipUtil";
+import { Bin } from "@Easy/Core/Shared/Util/Bin";
+import { MathUtil } from "@Easy/Core/Shared/Util/MathUtil";
+import { DropTableUtil } from "Code/Utility/DropTableUtil";
+import VoxelZonePlugin from "Code/Plugins/Sector/VoxelZone/VoxelZonePlugin";
+import { BlockMod, PlacedBlockData } from "Code/Plugins/Sector/VoxelZone/Util";
+import UserPlugin from "Code/Plugins/Players/User/UserPlugin";
+import { GetPrefabTimeout } from "Code/Utility/Blocks";
+import { WaitFrame } from "@Easy/Core/Shared/Util/TimeUtil";
+import { Constructor } from "@Easy/Core/Shared/Flamework/Types/types";
+import { ToolType } from "../Classes/ToolType";
+import { ToolTypes } from "./ToolTypes";
+
+/**A generated namespace for all blocks in the game */
+export namespace Blocks {
+
+__CONTENT__    /**All block types */
+    export type All = __ALL__;
+    
+    /**Maps constructors to blocks */
+    export const All = new Map<Constructor<All>, All>();
+
+    /**Keys of ids */
+    export type IdKeys<N extends number> = Extract<keyof typeof Blocks, `_${N}`>;
+
+    /**Gets a item from its constructor */
+    export function FromConstructor<C extends Constructor<All>, I extends InstanceType<C>>(cons: C): I {
+        let item = All.get(cons);
+        if (!item) {
+            item = new cons();
+            All.set(cons, item);
+        }
+        return item as I;
+    }
+
+    /**Gets a block from its constructor */
+    export function FromID<N extends number, K extends IdKeys<N>, I extends InstanceType<(typeof Blocks)[K]>>(id: N): I | undefined {
+        const cons = Blocks[`_${id}` as K];
+        if (!cons) return undefined;
+        return FromConstructor(cons) as I;
+    }
+
+    /**Gets a id from its constructor */
+    export function GetID<I extends All, C extends Constructor<I>>(cons: C): number {
+        const instance = FromConstructor(cons);
+        return instance.id;
+    }
+
+    /**Gets a block from its voxel name */
+    export function GetFromVoxel(voxel: string): Block {
+        __IF_VOXEL__
+        throw "Invalid voxel name";
+    }
+
+    /**Gets a block from its system name */
+    export function GetFromSystemName(systemName: string): Block | undefined {
+        const cons = Blocks[`${systemName}` as keyof typeof Blocks];
+        if (!cons) return undefined;
+        return FromConstructor(cons as Constructor<Block>);
+    }
+}
+
+__MODIFIERS__

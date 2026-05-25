@@ -1,0 +1,196 @@
+{
+    "title": "Item",
+    "description": "An item for the game Industrio",
+    "type": "object",
+    "properties": {
+        "systemName": {
+            "description": "Internal name",
+            "type": "string"
+        },
+        "name": {
+            "description": "Display name override",
+            "type": "string"
+        },
+        "description": {
+            "description": "Item description text",
+            "type": "string"
+        },
+        "tooltip": {
+            "description": "Item tooltip text",
+            "type": "string"
+        },
+        "limited": {
+            "description": "The date text of last of when it was last obtainable",
+            "type": "string"
+        },
+        "tags": {
+            "description": "Tags linked to item",
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+        },
+        "block": {
+            "description": "Block data for this item",
+            "type": "object",
+            "properties": {
+                "voxel": {
+                    "description": "Voxel name override",
+                    "type": "string"
+                },
+                "health": {
+                    "description": "Initial block health",
+                    "type": "integer"
+                },
+                "canRotate": {
+                    "description": "Can rotate on the Y axis",
+                    "type": "boolean"
+                },
+                "canPlaceUpsideDown": {
+                    "description": "Can place on a flipped Y axis",
+                    "type": "boolean"
+                },
+                "canPlaceOnSide": {
+                    "description": "Can placed on a 90 degree rotated Z axis",
+                    "type": "boolean"
+                },
+                "isSupportBlock": {
+                    "description": "Can blocks be placed on top of this block",
+                    "type": "boolean"
+                },
+                "isSolidBlock": {
+                    "description": "If this block will remove display blocks (like grass)",
+                    "type": "boolean"
+                },
+                "tools": {
+                    "description": "Effective tool types for breaking this block",
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "minItems": 1,
+                    "uniqueItems": true
+                },
+                "mods": {
+                    "description": "Mods for the block",
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "name": {
+                                "type": "string"
+                            },
+                            "data": {
+                                "type": "object"
+                            }
+                        },
+                        "required": ["name"]
+                    },
+                    "minItems": 1,
+                    "uniqueItems": true
+                }
+            },
+            "required": ["health", "canRotate", "canPlaceUpsideDown", "canPlaceOnSide", "isSupportBlock", "isSolidBlock"]
+        },
+        "tool": {
+            "type": "object",
+            "properties": {
+                "damage": {
+                    "description": "The damage this tool does per hit",
+                    "type": "number"
+                },
+                "speed": {
+                    "description": "The number of seconds this tool takes to swing",
+                    "type": "number"
+                },
+                "types": {
+                    "description": "Tool types that apply to this tool",
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "minItems": 1,
+                    "uniqueItems": true
+                }
+            },
+            "required": ["damage", "speed", "types"]
+        },
+        "recipes": {
+            "description": "A list of recipes for this item",
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "benches": {
+                        "description": "The system name of the bench this recipe is made at",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "minItems": 1,
+                        "uniqueItems": true
+                    },
+                    "inputs": {
+                        "description": "A list of items used to craft",
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "item": {
+                                    "description": "Internal item name",
+                                    "type": "string"
+                                },
+                                "quantity": {
+                                    "description": "The quantity of the item",
+                                    "type": "integer"
+                                }
+                            },
+                            "required": ["item", "quantity"]
+                        },
+                        "minItems": 1,
+                        "maxItems": 3,
+                        "uniqueItems": true
+                    },
+                    "outputs": {
+                        "description": "Item outputs when crafted",
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "item": {
+                                    "description": "Internal item name",
+                                    "type": "string"
+                                },
+                                "quantity": {
+                                    "description": "The base quantity the player will always get",
+                                    "type": "integer"
+                                },
+                                "table": {
+                                    "description": "Chanced outputs that add onto the base quantity based on [quantity, percentage]",
+                                    "type": "array",
+                                    "items": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "integer"
+                                        },
+                                        "minItems": 2,
+                                        "maxItems": 2
+                                    },
+                                    "minItems": 1
+                                }
+                            },
+                            "anyOf": [ { "required": ["item", "quantity"] }, { "required": ["item", "table"] } ]
+                        },
+                        "minItems": 1
+                    }
+                },
+                "required": ["benches", "inputs", "outputs"]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+        }
+    },
+    "required": ["systemName"]
+}

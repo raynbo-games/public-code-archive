@@ -1,0 +1,14 @@
+
+
+## __version__
+**__title__** __date__
+
+__description__
+
+Added:__additions__
+
+Removed:__removals__
+
+Changed:__changes__
+
+Fixed:__fixes__

@@ -1,0 +1,48 @@
+import { Constructor } from "@Easy/Core/Shared/Flamework/Types/types";
+import { Asset } from "@Easy/Core/Shared/Asset";
+import { Item } from "Code/Data/Classes/Item";
+import { ItemTag } from "Code/Data/Classes/ItemTag";
+import { ItemTags } from "Code/Data/Build/ItemTags";
+
+/**A generated namespace for all items in the game */
+export namespace Items {
+
+__CONTENT__    /**All item types */
+    export type All = __ALL__;
+    
+    /**Maps constructors to items */
+    export const All = new Map<Constructor<All>, All>();
+
+    /**Keys of ids */
+    export type IdKeys<N extends number> = Extract<keyof typeof Items, `_${N}`>;
+
+    /**Gets a item from its constructor */
+    export function FromConstructor<C extends Constructor<All>, I extends InstanceType<C>>(cons: C): I {
+        let item = All.get(cons);
+        if (!item) {
+            item = new cons();
+            All.set(cons, item);
+        }
+        return item as I;
+    }
+
+    /**Gets a item from its id */
+    export function FromID<N extends number, K extends IdKeys<N>, I extends InstanceType<(typeof Items)[K]>>(id: N): I | undefined {
+        const cons = Items[`_${id}` as K];
+        if (!cons) return undefined;
+        return FromConstructor(cons) as I;
+    }
+
+    /**Gets a id from its constructor */
+    export function GetID<I extends All, C extends Constructor<I>>(cons: C): number {
+        const instance = FromConstructor(cons);
+        return instance.id;
+    }
+
+    /**Gets a item from its system name */
+    export function GetFromSystemName(systemName: string): Item | undefined {
+        const cons = Items[`${systemName}` as keyof typeof Items];
+        if (!cons) return undefined;
+        return FromConstructor(cons as Constructor<Item>);
+    }
+}

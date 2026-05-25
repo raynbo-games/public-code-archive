@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Stone that has been cut and arranged in a more sturdy structure",
+  "tooltip": "",
+  "limited": "",
+  "block": {
+    "voxel": "",
+    "health": 40,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": true,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": true,
+    "isSolidBlock": true
+  }
+}

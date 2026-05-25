@@ -1,0 +1,45 @@
+import { Constructor } from "@Easy/Core/Shared/Flamework/Types/types";
+import { RecipeList, Recipe } from "Code/Data/Classes/Recipe";
+
+/**A generated namespace for all recipe lists in the game */
+export namespace RecipeLists {
+
+__CONTENT__    /**All recipe list types */
+    export type All = __ALL__;
+    
+    /**Maps constructors to recipe lists */
+    export const All = new Map<Constructor<All>, All>();
+
+    /**Keys of ids */
+    export type IdKeys<N extends number> = Extract<keyof typeof RecipeLists, `_${N}`>;
+
+    /**Gets a recipe list from its constructor */
+    export function FromConstructor<C extends Constructor<All>, I extends InstanceType<C>>(cons: C): I {
+        let item = All.get(cons);
+        if (!item) {
+            item = new cons();
+            All.set(cons, item);
+        }
+        return item as I;
+    }
+
+    /**Gets a recipe list from its id */
+    export function FromID<N extends number, K extends IdKeys<N>, I extends InstanceType<(typeof RecipeLists)[K]>>(id: N): I | undefined {
+        const cons = RecipeLists[`_${id}` as K];
+        if (!cons) return undefined;
+        return FromConstructor(cons) as I;
+    }
+
+    /**Gets a id from its constructor */
+    export function GetID<I extends All, C extends Constructor<I>>(cons: C): number {
+        const instance = FromConstructor(cons);
+        return instance.id;
+    }
+
+    /**Gets a recipe list from its bench's system name */
+    export function GetFromSystemName(systemName: string): RecipeList | undefined {
+        const cons = RecipeLists[`${systemName}` as keyof typeof RecipeLists];
+        if (!cons) return undefined;
+        return FromConstructor(cons as Constructor<RecipeList>);
+    }
+}

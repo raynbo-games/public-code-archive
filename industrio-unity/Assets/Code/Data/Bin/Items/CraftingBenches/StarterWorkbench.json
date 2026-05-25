@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Used to craft initial recipes to get started",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Machine",
+    "StarterItem"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 60,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": true,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "RequireSupport",
+        "data": {}
+      }
+    ]
+  }
+}

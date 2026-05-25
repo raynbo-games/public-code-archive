@@ -1,0 +1,1 @@
+export type ReturnSuccess<T = undefined> = (T extends undefined ? [success: true] : [success: true, output: T]) | [success: false, error: string];

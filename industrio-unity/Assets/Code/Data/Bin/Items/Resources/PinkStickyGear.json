@@ -1,0 +1,8 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "An ultra rare gear that is found from repairing damaged machine parts",
+  "tooltip": "",
+  "limited": ""
+}

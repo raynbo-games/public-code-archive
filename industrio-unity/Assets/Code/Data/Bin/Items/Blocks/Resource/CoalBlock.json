@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "A block of solid coal",
+  "tooltip": "",
+  "limited": "",
+  "block": {
+    "voxel": "",
+    "health": 40,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": false,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": true,
+    "isSolidBlock": true
+  },
+  "recipes": [
+    {
+      "benches": ["BasicWorkbench", "Workbench", "IndustrialWorkbench"],
+      "inputs": [
+        {
+          "item": "Coal",
+          "quantity": 10
+        }
+      ],
+      "outputs": [
+        {
+          "item": "CoalBlock",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

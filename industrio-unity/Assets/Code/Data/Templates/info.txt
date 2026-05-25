@@ -1,0 +1,16 @@
+**__title__** @_everyone
+__description__
+
+Play now: https://airship.gg/g/f83a0f4c-e402-4237-a9c4-46a898c55ca3
+
+**Patch Notes:**
+Version: __version__
+Date: __date__
+
+Added:__additions__
+
+Removed:__removals__
+
+Changed:__changes__
+
+Fixed:__fixes__

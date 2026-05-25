@@ -1,0 +1,44 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "A conveyor that splits items evenly",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Machine"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 40,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": true,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false
+  },
+  "recipes": [
+    {
+      "benches": ["IndustrialWorkbench"],
+      "inputs": [
+        {
+          "item": "Conveyor",
+          "quantity": 5
+        },
+        {
+          "item": "BlueStickyGear",
+          "quantity": 3
+        }
+      ],
+      "outputs": [
+        {
+          "item": "ConveyorSplitter",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+import { Constructor } from "@Easy/Core/Shared/Flamework/Types/types";
+import { ItemTag } from "Code/Data/Classes/ItemTag";
+
+/**A generated namespace for all item tags in the game */
+export namespace ItemTags {
+
+__CONTENT__    /**All item tag types */
+    export type All = __ALL__;
+    
+    /**Maps constructors to items */
+    export const All = new Map<Constructor<All>, All>();
+
+    /**Keys of ids */
+    export type IdKeys<N extends number> = Extract<keyof typeof ItemTags, `_${N}`>;
+
+    /**Gets a item tag from its constructor */
+    export function FromConstructor<C extends Constructor<All>, I extends InstanceType<C>>(cons: C): I {
+        let tag = All.get(cons);
+        if (!tag) {
+            tag = new cons();
+            All.set(cons, tag);
+        }
+        return tag as I;
+    }
+
+    /**Gets a item tag from its id */
+    export function FromID<N extends number, K extends IdKeys<N>, I extends InstanceType<(typeof ItemTags)[K]>>(id: N): I | undefined {
+        const cons = ItemTags[`_${id}` as K];
+        if (!cons) return undefined;
+        return FromConstructor(cons) as I;
+    }
+
+    /**Gets a id from its constructor */
+    export function GetID<I extends All, C extends Constructor<I>>(cons: C): number {
+        const instance = FromConstructor(cons);
+        return instance.id;
+    }
+
+    /**Gets a item tag from its system name */
+    export function GetFromSystemName(systemName: string): ItemTag | undefined {
+        const cons = ItemTags[`${systemName}` as keyof typeof ItemTags];
+        if (!cons) return undefined;
+        return FromConstructor(cons as Constructor<ItemTag>);
+    }
+}

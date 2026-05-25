@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "",
+  "tooltip": "",
+  "limited": "",
+  "tool": {
+    "damage": 0,
+    "speed": 0,
+    "types": [
+      "Plow"
+    ]
+  },
+  "recipes": [
+    {
+      "benches": ["BasicWorkbench", "Workbench", "IndustrialWorkbench", "Anvil"],
+      "inputs": [
+        {
+          "item": "OakWood",
+          "quantity": 10
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Plow",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

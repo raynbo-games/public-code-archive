@@ -1,0 +1,88 @@
+{
+  "$schema": "../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Machine",
+    "Crop",
+    "Unbreakable",
+    "Unobtainable",
+    "Harvestable"
+  ],
+  "tool": {
+    "damage": 0,
+    "speed": 0,
+    "types": [
+      "Axe",
+      "Pickaxe",
+      "Shovel",
+      "BlockBreaker",
+      "Plow",
+      "WateringCan",
+      "Godly"
+    ]
+  },
+  "block": {
+    "voxel": "",
+    "health": 0,
+    "tools": [
+      "Axe",
+      "Pickaxe",
+      "Shovel"
+    ],
+    "canRotate": false,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": true,
+    "isSolidBlock": true,
+    "mods": [
+      {
+        "name": "RequireSupport",
+        "data": {}
+      },
+      {
+        "name": "Grass",
+        "data": {
+          "top": "GrassTop"
+        }
+      },
+      {
+        "name": "OverrideDrops",
+        "data": {
+          "drops": [
+            {
+              "item": "",
+              "quantity": 0,
+              "table": [
+                [0, 0]
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "recipes": [
+    {
+      "benches": ["StarterWorkbench", "BasicWorkbench", "Workbench", "IndustrialWorkbench", "Anvil"],
+      "inputs": [
+        {
+          "item": "",
+          "quantity": 0
+        }
+      ],
+      "outputs": [
+        {
+          "item": "",
+          "quantity": 0,
+          "table": [
+            [0, 0]
+          ]
+        }
+      ]
+    }
+  ]
+}

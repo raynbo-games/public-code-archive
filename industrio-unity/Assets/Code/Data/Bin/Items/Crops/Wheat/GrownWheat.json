@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Oh hey its ready!",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Unbreakable",
+    "Unobtainable",
+    "Harvestable"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 0,
+    "canRotate": false,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "RequireSupport",
+        "data": {
+          "blocks": [
+            "Soil"
+          ]
+        }
+      },
+      {
+        "name": "OverrideDrops",
+        "data": {
+          "drops": [
+            {
+              "item": "WheatSeeds",
+              "quantity": 1,
+              "table": [
+                [
+                  1,
+                  10
+                ]
+              ]
+            },
+            {
+              "item": "Wheat",
+              "quantity": 2,
+              "table": [
+                [
+                  1,
+                  30
+                ],
+                [
+                  2,
+                  10
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

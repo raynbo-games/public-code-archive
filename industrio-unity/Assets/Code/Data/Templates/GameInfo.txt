@@ -1,0 +1,21 @@
+import { Game } from "@Easy/Core/Shared/Game";
+
+/**Version information for the game */
+export namespace GameInfo {
+    /**The name of the game here just in case i ever need to change it (skyblock cough cough) */
+    export const Name: string = `__name__`;
+    /**The major version of the game (super large updates) */
+    export const MajorVersion: number = __majorV__;
+    /**The minor version of the major version (each content update) */
+    export const MinorVersion: number = __minorV__;
+    /**The hotfix number of the minor version */
+    export const HotfixVersion: number = __hotfixV__;
+    /**The data build version */
+    export const BuildVersion: number = __buildV__;
+    /**The branch this is live on */
+    export const Branch = Game.IsEditor() ? `editor` : `develop`;
+    /**The full version text for the game including the name*/
+    export const NamedVersionText: string = `${Name} v${MajorVersion}.${MinorVersion}.${HotfixVersion}:${BuildVersion} (${Branch})`;
+    /**The full version text for the game */
+    export const VersionText: string = `v${MajorVersion}.${MinorVersion}.${HotfixVersion}:${BuildVersion} (${Branch})`;
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Grass? but wheres the dirt??",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Unbreakable",
+    "Unobtainable"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 0,
+    "canRotate": false,
+    "canPlaceUpsideDown": false,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "OverrideDrops",
+        "data": {}
+      }
+    ]
+  }
+}

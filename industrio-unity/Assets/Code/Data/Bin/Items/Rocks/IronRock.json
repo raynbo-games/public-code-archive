@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "A rock containing iron ore",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Unobtainable"
+  ],
+  "block": {
+    "voxel": "",
+    "health": 80,
+    "tools": [
+      "Pickaxe"
+    ],
+    "canRotate": true,
+    "canPlaceUpsideDown": true,
+    "canPlaceOnSide": false,
+    "isSupportBlock": false,
+    "isSolidBlock": false,
+    "mods": [
+      {
+        "name": "RequireSupport",
+        "data": {}
+      },
+      {
+        "name": "Staged",
+        "data": {
+          "stages": ["1"]
+        }
+      },
+      {
+        "name": "OverrideDrops",
+        "data": {
+          "drops": [
+            {
+              "item": "IronOre",
+              "quantity": 4,
+              "table": [
+                [
+                  1,
+                  20
+                ],
+                [
+                  2,
+                  30
+                ],
+                [
+                  3,
+                  30
+                ],
+                [
+                  4,
+                  10
+                ]
+              ]
+            },
+            {
+              "item": "CrystallizedIron",
+              "table": [
+                [
+                  1,
+                  5
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

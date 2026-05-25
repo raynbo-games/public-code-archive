@@ -1,0 +1,11 @@
+{
+  "$schema": "../../../../Templates/item.json",
+  "systemName": "",
+  "name": "",
+  "description": "Wheat that was freshly grown from seeds",
+  "tooltip": "",
+  "limited": "",
+  "tags": [
+    "Crop"
+  ]
+}
